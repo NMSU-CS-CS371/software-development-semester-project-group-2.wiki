@@ -73,3 +73,15 @@ Constraints: Lots and permits will come from NMSU Parking Services.
 Effort Estimation: 21
 
 Acceptance Test: Check five lots on the map against NMSU's parking map.
+
+## 7: Alerts
+
+Story: As a student, I want to be able to see campus events and alerts.
+
+Elaboration: ASNMSU is giving away free hats and I want an alert that tells me where.
+
+Constraints: As a website it is hard to send notifications so events can only be seen when logged in.
+
+Effort Estimation: 34
+
+Acceptance Test: Look up an event by ASNMSU and see that the alert pops up.
