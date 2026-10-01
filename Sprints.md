@@ -17,12 +17,12 @@ update this page with what actually happened and the goals for the next one.
 **Technical lead:** Sebastian Salgado
 
 **Goals**
-1. Get the project skeleton on the main branch so everyone can clone it and run it.
-2. Every team member makes a branch, a commit and a pull request.
-3. A campus map that opens on a phone, with the buildings we support marked.
-4. Tapping a building opens its info sheet with the name, code and address.
-5. Wiki has the Home, Problem Statement, User Stories and Sprints pages.
-6. Posted evacuation maps photographed for two buildings.
+1. Get the project skeleton on the main branch so everyone can clone it and run it. ✅
+2. Every team member makes a branch, a commit and a pull request. ✅
+3. A campus map that opens on a phone, with the buildings we support marked.✅
+4. Tapping a building opens its info sheet with the scraped name, code, photos and address. ✅
+5. Wiki has the Home, Problem Statement, User Stories and Sprints pages. ✅
+6. Posted evacuation maps photographed for two buildings. ✅
 
 **What we will demo:** open the site on a phone, see the NMSU campus map,
 tap a building, see its information.
@@ -41,12 +41,12 @@ tap a building, see its information.
 **Technical lead:** Brock Patten
 
 **Goals**
-1. All work moves onto personal branches, merged with pull requests.
-2. Tracing floor plan to find rooms with the room numbers.
+1. All work moves onto personal branches, merged with pull requests. ✅
+2. Tracing floor plan to find rooms with the room numbers. ✅
 3. A Locations page listing the NMSU properties.
 4. Domain model drawn as a UML class diagram and added to the wiki.
 5. Posted evacuation maps photographed for three buildings, shown in the app.
-6. Build Scraper for NMSU Maps and info. 
+6. Build Scraper for NMSU Maps and info. ✅
 
 **What we will demo:** search for a building by name or code and land on it.
 
