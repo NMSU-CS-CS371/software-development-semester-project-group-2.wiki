@@ -27,7 +27,7 @@ update this page with what actually happened and the goals for the next one.
 **What we will demo:** open the site on a phone, see the NMSU campus map,
 tap a building, see its information.
 
-**Sprint velocity:** _(fill in after the demo)_
+**Sprint velocity:** _4_
 
 **Team performance:** _(fill in after the demo — what each person did, percentages add to 100)_
 
