@@ -42,10 +42,11 @@ tap a building, see its information.
 
 **Goals**
 1. All work moves onto personal branches, merged with pull requests.
-2. Search: type a building name or code and go to that building.
+2. Tracing floor plan to find rooms with the room numbers.
 3. A Locations page listing the NMSU properties.
 4. Domain model drawn as a UML class diagram and added to the wiki.
-5. Posted evacuation maps photographed for four buildings, shown in the app.
+5. Posted evacuation maps photographed for three buildings, shown in the app.
+6. Build Scraper for NMSU Maps and info. 
 
 **What we will demo:** search for a building by name or code and land on it.
 
@@ -63,9 +64,10 @@ tap a building, see its information.
 **Goals**
 1. Directions from where you are to a building: walking, biking or driving.
 2. Turn-by-turn steps and a message when you arrive.
-3. Our own traced floor plan for Hardman and Jacobs, with the room numbers.
+3. Search: type a building name or code and go to that building.
 4. Software Design wiki page with the UML class diagram of our real classes.
 5. Non-functional Requirements wiki page, and a review of all user stories.
+6. Scrape more buildings with a traced floor plan.
 
 **What we will demo:** pick a building, follow the directions, arrive.
 
@@ -83,9 +85,10 @@ tap a building, see its information.
 **Goals**
 1. Search a room the way it is written on a class schedule (SH 118A) and go to it.
 2. Directions to the right entrance, then arrows from that door to the room.
-3. A second building with a traced floor plan.
+3. Scrape more buildings with a traced floor plan.
 4. Verification and Validation wiki page with our tests and coverage report.
 5. Photos and facts for ten buildings, all checked against NMSU's records.
+6. Add Parks and Lots with no floorplan.
 
 **What we will demo:** type a room code from a schedule and get walked to the room.
 
