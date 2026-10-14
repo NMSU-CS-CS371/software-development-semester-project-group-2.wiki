@@ -43,11 +43,11 @@ tap a building, see its information.
 **Goals**
 1. All work moves onto personal branches, merged with pull requests. ✅
 2. Tracing floor plan to find rooms with the room numbers. ✅
-3. A Locations page listing the NMSU properties.
-4. Domain model drawn as a UML class diagram and added to the wiki.
+3. A Locations page listing the NMSU properties.  ✅
+4. Domain model drawn as a UML class diagram and added to the wiki.  ✅
 5. Posted evacuation maps photographed for three buildings, shown in the app.✅
 6. Build scraper for NMSU maps and info. ✅
-7. Add map settings options
+7. Add map settings options  ✅
 
 **What we will demo:** search for a building by name or code and land on it.
 
