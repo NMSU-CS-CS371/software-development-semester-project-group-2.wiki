@@ -18,4 +18,4 @@ Better NMSU Maps will be a campus map website for NMSU students. The main idea i
 - [User Stories](User-Stories)
 - [Sprints](Sprints)
 - [Domain Model](Domain-Model)
-- [Software Design] (Software-Design)
+- [Software Design](Software-Design)
