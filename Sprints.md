@@ -65,7 +65,7 @@ tap a building, see its information.
 **Goals**
 1. Directions from where you are to a building: walking, biking or driving.
 2. Turn-by-turn steps and a message when you arrive.
-3. Search: type a building name or code and go to that building.
+3. Search: type a building name or code and go to that building. ✅
 4. Software Design wiki page with the UML class diagram of our real classes.
 5. Non-functional Requirements wiki page, and a review of all user stories.
 6. Scrape more buildings with a traced floor plan.
