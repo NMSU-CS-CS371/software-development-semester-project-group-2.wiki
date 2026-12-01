@@ -24,14 +24,13 @@ update this page with what actually happened and the goals for the next one.
 5. Wiki has the Home, Problem Statement, User Stories and Sprints pages. ✅
 6. Posted evacuation maps photographed for two buildings. ✅
 
-**What we will demo:** open the site on a phone, see the NMSU campus map,
-tap a building, see its information.
+**What we demoed:** We opened the site on a phone, showed the NMSU campus map, tapped a building, and showed its name, code, photos, and address.
 
 **Sprint velocity:** _4_
 
-**Team performance:** _(fill in after the demo — what each person did, percentages add to 100)_
+**Team performance:** Sebastian Salgado 32%. Matthew Holets 9%. Brock Patten 28%. Wax Sahm 15%. Taymari La Cour 16%.
 
-**Sprint reflection:** _(fill in after the demo — what went well, what didn't, what we change)_
+**Sprint reflection:** What went well: Files and pages started nicely, what didn't go well: nothing setting up wasnt bad, what we change: possibly a better folder structure so data is clear and not scattered
 
 ---
 
@@ -49,11 +48,11 @@ tap a building, see its information.
 6. Build scraper for NMSU maps and info. ✅
 7. Add map settings options  ✅
 
-**What we will demo:** search for a building by name or code and land on it.
+**What we demoed:** We searched for a building by name or code and the map landed on that building.
 
-**Sprint velocity:** _(after the demo)_
-**Team performance:** _(after the demo)_
-**Sprint reflection:** _(after the demo)_
+**Sprint velocity:** _4_
+**Team performance:** Sebastian Salgado 32%. Matthew Holets 28%. Brock Patten 20%. Wax Sahm 10%. Taymari La Cour 10%.
+**Sprint reflection:** What went well: all steps here went smoothly which was nice, what didn't go well: tracing the floorplans, it made it look inconsistent, what we change: possibly a better floorplan so that they are consistant 
 
 ---
 
@@ -63,18 +62,18 @@ tap a building, see its information.
 **Technical lead:** Sebastian Salgado
 
 **Goals**
-1. Directions from where you are to a building: walking, biking or driving.
-2. Turn-by-turn steps and a message when you arrive.
+1. Directions from where you are to a building: walking, biking or driving. ✅
+2. Turn-by-turn steps and a message when you arrive. ✅ 
 3. Search: type a building name or code and go to that building. ✅
 4. Software Design wiki page with the UML class diagram of our real classes. ✅
-5. Non-functional Requirements wiki page, and a review of all user stories.
-6. Scrape more buildings with a traced floor plan.
+5. Non-functional Requirements wiki page, and a review of all user stories. ✅
+6. Scrape more buildings with a traced floor plan. ✅ (partial)
 
-**What we will demo:** pick a building, follow the directions, arrive.
+**What we demoed:** We picked a building, followed the turn-by-turn directions, and showed the arrival message.
 
-**Sprint velocity:** _(after the demo)_
-**Team performance:** _(after the demo)_
-**Sprint reflection:** _(after the demo)_
+**Sprint velocity:** _4_
+**Team performance:** Sebastian Salgado 32%. Matthew Holets 16%. Brock Patten 28%. Wax Sahm 15%. Taymari La Cour 9%.
+**Sprint reflection:** What went well: implementation was easy and wiki pages were mades and new floorplans got implemented so far smooth, what didn't go well: tracing the floorplans, still made it look inconsistent, what we change: possibly a better floorplan so that they are consistant 
 
 ---
 
@@ -84,18 +83,18 @@ tap a building, see its information.
 **Technical lead:** Sebastian Salgado
 
 **Goals**
-1. Search a room the way it is written on a class schedule (SH 118A) and go to it.
-2. Directions to the right entrance, then arrows from that door to the room.
-3. Scrape more buildings with a traced floor plan.
-4. Verification and Validation wiki page with our tests and coverage report.
-5. Photos and facts for ten buildings, all checked against NMSU's records.
-6. Add Parks and Lots with no floorplan.
+1. Search a room the way it is written on a class schedule (SH 118A) and go to it. ✅
+2. Directions to the right entrance, then arrows from that door to the room. ✅ (partial)
+3. Scrape more buildings with a traced floor plan. ✅
+4. Verification and Validation wiki page with our tests and coverage report. ✅
+5. Photos and facts for ten buildings, all checked against NMSU's records. ✅
+6. Add Parks and Lots with no floorplan.✅(partial)
 
-**What we will demo:** type a room code from a schedule and get walked to the room.
+**What we demoed:** We typed a room code the way a schedule writes it and showed the walk to that room.
 
-**Sprint velocity:** _(after the demo)_
-**Team performance:** _(after the demo)_
-**Sprint reflection:** _(after the demo)_
+**Sprint velocity:** _6_
+**Team performance:** Sebastian Salgado 35%. Matthew Holets 8%. Brock Patten 22%. Wax Sahm 21%. Taymari La Cour 14%.
+**Sprint reflection:** What went well: Room search if fast and queries fast, photos and facts look good and directions look good, all positives, what didn't go well: directions were out of scope and had to be re-written, what we change: verifying everything is in scope and directives are obtained properly
 
 ---
 
@@ -105,14 +104,14 @@ tap a building, see its information.
 **Technical lead:** Brock Patten
 
 **Goals**
-1. No new features. Fix bugs and finish what is half done.
+1. No new features. Fix bugs and finish what is half done. ✅
 2. Practice the six minute final demo until it runs clean.
-3. Status note added to every user story and to the design page.
-4. Close every finished issue; comment on every unfinished one.
-5. All wiki pages reachable from Home, consistent formatting, README finished.
+3. Status note added to every user story and to the design page. ✅
+4. Close every finished issue; comment on every unfinished one. ✅
+5. All wiki pages reachable from Home, consistent formatting, README finished. ✅
 
 **What we will demo:** the finished product, start to finish.
 
-**Sprint velocity:** _(after the demo)_
-**Team performance:** _(after the demo)_
+**Sprint velocity:** _2_
+**Team performance:** Sebastian Salgado 30%. Matthew Holets 16%. Brock Patten 31%. Wax Sahm 15%. Taymari La Cour 8%.
 **Sprint reflection:** _(after the demo)_
