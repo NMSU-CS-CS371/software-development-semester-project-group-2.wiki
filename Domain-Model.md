@@ -4,3 +4,5 @@
 
 #### Description
 The requirements are person, building, floorplans, and rooms. We need a person to use are program. We need buildings because they have floors and the rooms. We need floorplans to display the blueprint of the floors and rooms. We need rooms so that the floor plan has something to display.
+
+Parks are places with no floors. Parking lots were in the domain as places with a permit color. The lot records are future work. Alerts and entrance photos are not implemented.
