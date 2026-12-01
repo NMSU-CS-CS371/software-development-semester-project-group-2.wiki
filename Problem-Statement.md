@@ -4,29 +4,26 @@
 
 New students at NMSU have a hard time finding their classes. The class schedule only gives a building code and room number, like "SH 118A". Students have to figure out what the code means, find the building, and then find the room inside. The campus maps we have used show buildings, but you can't search for a room and there are no floor plans. The only floor plans are the evacuation maps posted inside the buildings, so you don't see them until you are already there.
 
-## What we plan to build
+## What we built
 
-We plan to build a website that works on phones and shows a map of the NMSU campus. It will not need a login or an app download.
+A website that works on phones and shows a map of the NMSU Las Cruces campus. It does not need a login or an app download. It is hosted on GitHub Pages. The map uses MapLibre. The interface is our own CSS, with Framework7 icons.
 
-Planned features:
+## Shipped in this version:
 
-- A map of the Las Cruces campus with buttons on the buildings we support. The building name shows above each button.
-- A search bar where you can type a building name, a building code, or a room the way it's written on your schedule (SH 118A, HJLC 225).
-- A page for each building with its floor plan, a photo of the evacuation map posted in the building, photos, and basic facts (address, code, year built, floors).
-- Tapping a room on the floor plan highlights it and shows arrows from the nearest door or stairs to the room.
-- Directions from where you are to the building, walking, biking, or driving, with turn-by-turn steps.
-- A message when you get to the building.
-- A map settings button for things like showing your location, turning the map to the way you're facing, and going back to campus.
-- A list of all NMSU locations.
-- Filters to show other kinds of places: parks, places to eat, housing and parking lots.
+- A campus map with the buildings we support marked.
+- Search for a building name, a building code, or a room written like a schedule (SH 118A, SH118A).
+- A page for each supported building with its floor plan, photos, and facts, plus a link to NMSU's map.
+- Where a hallway was traced, a walk from a door or stair to the room.
+- Walking, biking, or driving directions to the building, with turn-by-turn steps and an arrival message.
+- Map settings, a locations list, and filters. Parks are on the map. Parking lot outlines are not checked in yet.
 
-It won't only be for new students. Students who have been here a while can use it to find places they haven't been yet, like places to eat or a park nearby.
+## Not in this version (future work):
 
-The data will come from NMSU (Space Planning for buildings, the Registrar for building codes, the class schedule for room numbers), photos we take of the posted evacuation maps, and OpenStreetMap for paths and roads. We don't want to show anything that isn't from a real source.
-
-For the first version we will do 10 buildings, with Hardman and Jacobs as the first building with full floor plans. We are not doing accounts, saving schedules, or floor plans for every building yet. Phone GPS also can't tell what floor or room you are in, so inside the building the floor plan will do the guiding.
-
-We plan to use MapLibre for the map, Framework7 for the interface, and host it on GitHub Pages.
+- Entrance photos we take ourselves.
+- Campus alerts. No accounts.
+- The outdoor route and the indoor walk using the same door.
+- A hallway walk for every room, and a floor plan for every campus building.
+- Saving a class schedule. Phone GPS cannot tell the floor, so the floor plan does the indoor guiding.
 
 ## End User Profile
 
@@ -55,4 +52,4 @@ These are our target numbers. We have not measured them yet, and we will test th
 
 ## Product Core
 
-Getting a student from the room code on their schedule to the actual room. Other maps stop at the building, ours will show the room and how to get to it.
+Getting a student from the room code on their schedule to the actual room, for the buildings we traced.
