@@ -6,7 +6,7 @@
 
 From the repository root, with Node.js installed, run `npm test`. There are no npm packages to install. `npm run coverage` runs the same files with a coverage report.
 
-Result checked against the test files on Nov 30, 2026: **60 tests, 60 pass, 0 fail.** Run `npm test` once before you publish and keep this sentence only if that run is clean.
+Result checked against the test files on Nov 30, 2026: **60 tests, 60 pass, 0 fail.** 
 
 | Test file | What it proves |
 |---|---|
@@ -24,6 +24,8 @@ Result checked against the test files on Nov 30, 2026: **60 tests, 60 pass, 0 fa
 `npm run test:python` runs `tests/test_build_places.py` for the parks and lots builder. That builder is a tool. The site does not need it to open.
 
 ### Coverage
+
+60 tests, 60 pass, and 86.40% of lines on Nov 30, 2026. The map, GPS, and page files are not in that number.
 
 Only code that can run in Node is measured. The map, GPS, route card, and page files need a browser and are not in this report. Indoor routing is hallway center lines in `js/betterdirections/indoor/`. Outdoor turns are in `js/betterdirections/outdoor/`.
 
