@@ -2,7 +2,9 @@
 
 CS 371 project by The Brainy Bunch.
 
-Better NMSU Maps will be a campus map website for NMSU students. The main idea is you type in a room from your class schedule (like SH 118A) and it shows you the building, the room on the floor plan, and how to get there. No login and nothing to download.
+Better NMSU Maps will be a campus map website for NMSU students. The main idea is you type in a room from your class schedule (like SH 118A), and it shows you the building, the room on the floor plan, and how to get there. No login and nothing to download.
+
+The site is published at https://nmsu-cs-cs371.github.io/software-development-semester-project-group-2/
 
 ## Team
 
@@ -20,3 +22,4 @@ Better NMSU Maps will be a campus map website for NMSU students. The main idea i
 - [Domain Model](Domain-Model)
 - [Software Design](Software-Design)
 - [Nonfunctional Requirements](Nonfunctional-Requirements) 
+- [Verification and Validation](Verification-and-Validation)
