@@ -30,7 +30,7 @@ update this page with what actually happened and the goals for the next one.
 
 **Team performance:** Sebastian Salgado 32%. Matthew Holets 9%. Brock Patten 28%. Wax Sahm 15%. Taymari La Cour 16%.
 
-**Sprint reflection:** What went well: Files and pages started nicely, what didn't go well: nothing setting up wasnt bad, what we change: possibly a better folder structure so data is clear and not scattered
+**Sprint reflection:** What went well: files and pages started nicely. What didn't go well: nothing. Setting up wasn't bad. What we will change: a clearer folder structure so data is not scattered.
 
 ---
 
@@ -52,8 +52,7 @@ update this page with what actually happened and the goals for the next one.
 
 **Sprint velocity:** _4_
 **Team performance:** Sebastian Salgado 32%. Matthew Holets 28%. Brock Patten 20%. Wax Sahm 10%. Taymari La Cour 10%.
-**Sprint reflection:** What went well: all steps here went smoothly which was nice, what didn't go well: tracing the floorplans, it made it look inconsistent, what we change: possibly a better floorplan so that they are consistant 
-
+**Sprint reflection:** What went well: the steps in this sprint went smoothly. What didn't go well: tracing the floor plans made them look inconsistent. What we will change: floor plans that are consistent with each other.
 ---
 
 ## Sprint 3 — Oct 14 to Nov 11, 2026 (three weeks)
@@ -73,7 +72,7 @@ update this page with what actually happened and the goals for the next one.
 
 **Sprint velocity:** _4_
 **Team performance:** Sebastian Salgado 32%. Matthew Holets 16%. Brock Patten 28%. Wax Sahm 15%. Taymari La Cour 9%.
-**Sprint reflection:** What went well: implementation was easy and wiki pages were mades and new floorplans got implemented so far smooth, what didn't go well: tracing the floorplans, still made it look inconsistent, what we change: possibly a better floorplan so that they are consistant 
+**Sprint reflection:** What went well: implementation was easy, wiki pages were made, and new floor plans were added. What didn't go well: tracing the floor plans still made them look inconsistent. What we will change: floor plans that are consistent with each other.
 
 ---
 
@@ -94,7 +93,7 @@ update this page with what actually happened and the goals for the next one.
 
 **Sprint velocity:** _6_
 **Team performance:** Sebastian Salgado 35%. Matthew Holets 8%. Brock Patten 22%. Wax Sahm 21%. Taymari La Cour 14%.
-**Sprint reflection:** What went well: Room search if fast and queries fast, photos and facts look good and directions look good, all positives, what didn't go well: directions were out of scope and had to be re-written, what we change: verifying everything is in scope and directives are obtained properly
+**Sprint reflection:** What went well: room search is fast, and photos, facts, and directions look good. What didn't go well: directions were out of scope and had to be rewritten. What we will change: checking that the work stays in scope and that the directions match the doors we mean.
 
 ---
 
