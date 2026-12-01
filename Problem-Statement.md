@@ -42,7 +42,7 @@ Our main user is a new NMSU student (freshman or transfer) trying to find their 
 
 Right now a student has to figure out the building code, find the building, and then search inside for the room. With our website they can type the room from their schedule and see the building and the room on the floor plan in one search.
 
-These are our target numbers. The two timings have not been measured on a phone. The room-search and building-fact checks are covered by the automated tests.:
+These are our target numbers. The two timings have not been measured on a phone. The room-search and building-fact checks are covered by the automated tests.
 
 - Under 10 seconds from typing a room code to seeing the room highlighted on the floor plan.
 - 100% of the rooms on our test list are found when typed like the class schedule.
